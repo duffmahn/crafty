@@ -20,8 +20,8 @@
     "react-portal": "^4.1.5",
     "react-router": "^4.2.0",
     "react-router-dom": "^4.2.2",
-    "react-scripts": "1.1.4",
-    "react-tetris": "0.0.6",
+    "react-scripts": "5.0.1",
+    "react-tetris": "0.4.0",
     "validatorjs": "^3.14.2",
     "web3": "^1.0.0-beta.34"
   },
@@ -47,6 +47,6 @@
     "eslint-plugin-standard": "^3.0.1",
     "react-app-rewire-mobx": "^1.0.8",
     "react-app-rewire-polyfills": "^0.2.0",
-    "react-app-rewired": "^1.5.0"
+    "react-app-rewired": "^2.2.1"
   }
 }
